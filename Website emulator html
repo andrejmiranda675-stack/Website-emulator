@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Virtual Device Emulator</h1>
+
+<div id="screen">
+    Starting...
+</div>
+
+<button onclick="runApp()">Run App</button>
+
+<script src="emulator.js"></script>
+
+</body>
+</html>
